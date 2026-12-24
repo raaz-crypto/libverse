@@ -53,9 +53,9 @@ uint16_t verse_to_be16(uint16_t x) {
 	return MK16(B32(ptr, 0), B32(ptr, 1));
 }
 
-uint16_t verse_to_le32(uint16_t x) {
+uint16_t verse_to_le16(uint16_t x) {
 	uint8_t *ptr = (uint8_t *)&x;
-	return MK32(B32(ptr, 1), B32(ptr, 0));
+	return MK16(B32(ptr, 1), B32(ptr, 0));
 }
 
 uint32_t verse_to_be32(uint32_t x) {
